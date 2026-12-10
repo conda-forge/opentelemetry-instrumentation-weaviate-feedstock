@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-weaviate
-  version: "0.63.1"
+  version: "0.64.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_weaviate-${{ version }}.tar.gz
-  sha256: 6030b4b4168b607d42a81154e87c4ef839728aa469550fe009907564e836b6ce
+  sha256: 6394579cae61302f9ba0abdabaa71110d333069ad71350d7783b7812bd99b50b
 
 build:
   number: 0
